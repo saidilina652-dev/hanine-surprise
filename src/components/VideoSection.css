@@ -1,0 +1,56 @@
+.videoPage{
+
+height:100vh;
+background:#000;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+color:white;
+
+
+
+}
+
+.videoPage h1{
+
+font-size:55px;
+margin-bottom:40px;
+
+}
+
+.cinema{
+
+width:85%;
+max-width:1100px;
+
+border:10px solid #111;
+
+border-radius:20px;
+
+
+
+box-shadow:
+0 0 80px rgba(255,255,255,.15);
+
+}
+
+.cinema video{
+
+width:100%;
+
+display:block;
+
+}
+
+.videoPage p{
+
+margin-top:25px;
+
+font-size:20px;
+
+opacity:.8;
+
+}
